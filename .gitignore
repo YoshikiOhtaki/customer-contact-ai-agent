@@ -168,3 +168,7 @@ cython_debug/
 .db_service/
 .chroma/
 logs/
+
+.db/
+.DS_Store
+.streamlit/secrets.toml
